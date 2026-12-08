@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Create a REST API with FastAPI, including read and create endpoints, path parameters, and request validation.",
+      "path": "assignments/building-rest-apis-with-fastapi",
+      "dueDate": "2026-12-15"
     }
   ]
 }
