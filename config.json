@@ -65,6 +65,13 @@
       "description": "Create a REST API with FastAPI, including read and create endpoints, path parameters, and request validation.",
       "path": "assignments/building-rest-apis-with-fastapi",
       "dueDate": "2026-12-15"
+    },
+    {
+      "id": "python-data-structures",
+      "title": "Python Data Structures",
+      "description": "Use lists and dictionaries to build and manage a simple book catalog.",
+      "path": "assignments/python-data-structures",
+      "dueDate": "2026-12-15"
     }
   ]
 }
